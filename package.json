@@ -1,0 +1,4 @@
+{"name":"mehrotra-diagnostics","private":true,"engines":{"node":">=20"},
+"scripts":{"dev":"next dev","build":"next build","start":"next start","setup":"node --env-file=.env scripts/setup.mjs"},
+"dependencies":{"next":"^15","react":"^19","react-dom":"^19","mysql2":"^3"},
+"devDependencies":{"typescript":"^5","@types/react":"^19","@types/node":"^22"}}
